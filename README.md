@@ -1,2 +1,15 @@
 # js-simple-counter
-Day 1 of my 30 Days JavaScript Challenge — a simple counter built with vanilla JS.
+
+A simple counter built using HTML, CSS, and JavaScript.
+
+## Features
+- Increase
+- Decrease
+- Reset
+
+Part of my 30 Days JavaScript Challenge.
+
+
+
+
+
